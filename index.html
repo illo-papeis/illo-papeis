@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ILLO Papéis LTDA</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #333;
+  }
+
+  /* Banner topo com sua imagem */
+  .banner-topo {
+    position: relative;
+    background-image: url('https://i.imgur.com/SffWulp.jpg');
+    background-size: cover;
+    background-position: center center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 0 0 8px rgba(0,0,0,0.7);
+  }
+
+  .banner-topo::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 1;
+  }
+
+  .banner-topo > div {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+  }
+
+  /* Seção Horário */
+  section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  h2 {
+    color: #1e90ff;
+    text-align: center;
+  }
+
+  .hours {
+    background: white;
+    max-width: 320px;
+    margin: 20px auto 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* Catálogo */
+  .category {
+    margin-top: 40px;
+  }
+
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .product {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .product h3 {
+    margin: 10px 10px 5px 10px;
+  }
+
+  .product p {
+    font-size: 14px;
+    margin: 0 10px 15px 10px;
+    flex-grow: 1;
+  }
+
+  .product a {
+    display: block;
+    background: #25d366;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0 0 8px 8px;
+    transition: background 0.3s ease;
+  }
+
+  .product a:hover {
+    background: #1ebe5d;
+  }
+
+  iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: 8px;
+  }
+
+  footer {
+    background: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+  }
+
+  .whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    transition: background 0.3s ease;
+    z-index: 100;
+  }
+
+  .whatsapp-float:hover {
+    background: #1ebe5d;
+  }
+
+</style>
+</head>
+<body>
+
+<!-- Banner topo com sua imagem -->
+<div class="banner-topo">
+  <div>
+    <h1>ILLO Papéis LTDA</h1>
+    <p>Produtos de Limpeza e Embalagens – Orçamento pelo WhatsApp</p>
+  </div>
+</div>
+
+<!-- Horário -->
+<section>
+  <h2>Horário de Funcionamento</h2>
+  <div class="hours">
+    <p><strong>Sábado:</strong> Fechado</p>
+    <p><strong>Domingo:</strong> Fechado</p>
+    <p><strong>Segunda-feira:</strong> 07:30–11:45, 13:30–18:00</p>
+    <p><strong>Terça-feira:</strong> 07:30–11:45, 13:30–18:00</p>
+    <p><strong>Quarta-feira:</strong> 07:30–11:45, 13:30–18:00</p>
+    <p><strong>Quinta-feira:</strong> 07:30–11:45, 13:30–18:00</p>
+    <p><strong>Sexta-feira:</strong> 07:30–11:45, 13:30–18:00</p>
+  </div>
+</section>
+
+<!-- Catálogo de Produtos -->
+<section>
+  <h2>Catálogo de Produtos</h2>
+
+  <div class="category">
+    <h2>🧼 Produtos de Limpeza</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1581579185169-1c6c1f15a8b3?auto=format&fit=crop&w=600&q=80" alt="Desinfetante" />
+        <h3>Desinfetante</h3>
+        <p>Perfumes variados, uso profissional e doméstico.</p>
+        <a href="https://wa.me/5549988392983" target="_blank">Solicitar Orçamento</a>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?auto=format&fit=crop&w=600&q=80" alt="Detergente" />
+        <h3>Detergente</h3>
+        <p>Alta eficiência para limpeza diária.</p>
+        <a href="https://wa.me/5549988392983" target="_blank">Solicitar Orçamento</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="category">
+    <h2>🧻 Papéis e Descartáveis</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1620799139834-6b8f844fbe61?auto=format&fit=crop&w=600&q=80" alt="Papel Toalha" />
+        <h3>Papel Toalha</h3>
+        <p>Ideal para empresas e residências.</p>
+        <a href="https://wa.me/5549988392983" target="_blank">Solicitar Orçamento</a>
+      </div>
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1615485737651-46cce1e1b9d7?auto=format&fit=crop&w=600&q=80" alt="Copos Descartáveis" />
+        <h3>Copos Descartáveis</h3>
+        <p>Diversos tamanhos para uso diário.</p>
+        <a href="https://wa.me/5549988392983" target="_blank">Solicitar Orçamento</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="category">
+    <h2>📦 Embalagens</h2>
+    <div class="products">
+
+      <div class="product">
+        <img src="https://images.unsplash.com/photo-1598514983205-69d0c43f3b3f?auto=format&fit=crop&w=600&q=80" alt="Embalagens Plásticas" />
+        <h3>Embalagens Plásticas</h3>
+        <p>Potes, sacolas, filmes e caixas.</p>
+        <a href="https://wa.me/5549988392983" target="_blank">Solicitar Orçamento</a>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- Endereço com mapa -->
+<section>
+  <h2>Endereço</h2>
+  <p style="text-align:center;">📍 Rua Doutor Maruri, 1085</p>
+  <a href="https://www.google.com/maps?q=Rua+Doutor+Maruri+1085" target="_blank">
+    <iframe src="https://www.google.com/maps?q=Rua+Doutor+Maruri+1085&output=embed"></iframe>
+  </a>
+</section>
+
+<!-- Rodapé -->
+<footer>
+  <p>© 2026 ILLO Papéis LTDA - Todos os direitos reservados</p>
+</footer>
+
+<!-- Botão WhatsApp flutuante -->
+<a class="whatsapp-float" href="https://wa.me/5549988392983" target="_blank">
+  💬 WhatsApp
+</a>
+
+</body>
+</html>
